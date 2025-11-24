@@ -1,0 +1,18 @@
+# Dependencias de Node.js
+# Esta carpeta contiene todos los paquetes de los que depende tu proyecto.
+# Se puede regenerar ejecutando `npm install` o `yarn install`.
+/node_modules
+
+# Archivos de credenciales
+# El archivo key.json contiene información sensible de tu cuenta de servicio de Firebase.
+# ¡Nunca debe ser subido a un repositorio público!
+key.json
+
+# Archivos de build
+# Si compilas tu TypeScript a JavaScript, esos archivos no deberían estar en el repositorio.
+/dist
+*.js
+*.js.map
+
+# Archivos de entorno
+.env
